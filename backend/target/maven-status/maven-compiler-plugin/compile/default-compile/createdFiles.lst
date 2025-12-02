@@ -1,0 +1,8 @@
+com\resumebuilder\service\PdfGenerationService.class
+com\resumebuilder\ResumeBuilderApplication.class
+com\resumebuilder\controller\ResumeController.class
+com\resumebuilder\repository\ResumeRepository.class
+com\resumebuilder\service\ResumeService.class
+com\resumebuilder\model\Resume$Experience.class
+com\resumebuilder\model\Resume.class
+com\resumebuilder\model\Resume$Education.class

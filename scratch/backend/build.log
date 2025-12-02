@@ -1,0 +1,172 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.resumebuilder:backend >----------------------
+[INFO] Building backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ backend ---
+[INFO] Deleting C:\Users\Pravalika bitla\.gemini\antigravity\scratch\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 6 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/ResumeService.java:[15,36] variable resumeRepository not initialized in the default constructor
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/ResumeService.java:[16,40] variable pdfGenerationService not initialized in the default constructor
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[26,50] cannot find symbol
+  symbol:   method getFullName()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[30,53] cannot find symbol
+  symbol:   method getEmail()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[30,81] cannot find symbol
+  symbol:   method getPhone()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[36,23] cannot find symbol
+  symbol:   method getSummary()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[36,55] cannot find symbol
+  symbol:   method getSummary()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[38,50] cannot find symbol
+  symbol:   method getSummary()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[43,23] cannot find symbol
+  symbol:   method getExperience()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[43,58] cannot find symbol
+  symbol:   method getExperience()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[45,52] cannot find symbol
+  symbol:   method getExperience()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[46,51] cannot find symbol
+  symbol:   method getRole()
+  location: variable exp of type com.resumebuilder.model.Resume.Experience
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[46,76] cannot find symbol
+  symbol:   method getCompany()
+  location: variable exp of type com.resumebuilder.model.Resume.Experience
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[49,46] cannot find symbol
+  symbol:   method getDuration()
+  location: variable exp of type com.resumebuilder.model.Resume.Experience
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[50,51] cannot find symbol
+  symbol:   method getDescription()
+  location: variable exp of type com.resumebuilder.model.Resume.Experience
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[56,23] cannot find symbol
+  symbol:   method getEducation()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[56,57] cannot find symbol
+  symbol:   method getEducation()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[58,51] cannot find symbol
+  symbol:   method getEducation()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[59,51] cannot find symbol
+  symbol:   method getDegree()
+  location: variable edu of type com.resumebuilder.model.Resume.Education
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[60,51] cannot find symbol
+  symbol:   method getInstitution()
+  location: variable edu of type com.resumebuilder.model.Resume.Education
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[60,82] cannot find symbol
+  symbol:   method getYear()
+  location: variable edu of type com.resumebuilder.model.Resume.Education
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[66,23] cannot find symbol
+  symbol:   method getSkills()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[66,54] cannot find symbol
+  symbol:   method getSkills()
+  location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[69,43] cannot find symbol
+  symbol:   method getSkills()
+  location: variable resume of type com.resumebuilder.model.Resume
+[INFO] 24 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.242 s
+[INFO] Finished at: 2025-11-28T18:41:24+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/ResumeService.java:[15,36] variable resumeRepository not initialized in the default constructor
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/ResumeService.java:[16,40] variable pdfGenerationService not initialized in the default constructor
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[26,50] cannot find symbol
+[ERROR]   symbol:   method getFullName()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[30,53] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[30,81] cannot find symbol
+[ERROR]   symbol:   method getPhone()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[36,23] cannot find symbol
+[ERROR]   symbol:   method getSummary()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[36,55] cannot find symbol
+[ERROR]   symbol:   method getSummary()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[38,50] cannot find symbol
+[ERROR]   symbol:   method getSummary()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[43,23] cannot find symbol
+[ERROR]   symbol:   method getExperience()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[43,58] cannot find symbol
+[ERROR]   symbol:   method getExperience()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[45,52] cannot find symbol
+[ERROR]   symbol:   method getExperience()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[46,51] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable exp of type com.resumebuilder.model.Resume.Experience
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[46,76] cannot find symbol
+[ERROR]   symbol:   method getCompany()
+[ERROR]   location: variable exp of type com.resumebuilder.model.Resume.Experience
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[49,46] cannot find symbol
+[ERROR]   symbol:   method getDuration()
+[ERROR]   location: variable exp of type com.resumebuilder.model.Resume.Experience
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[50,51] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable exp of type com.resumebuilder.model.Resume.Experience
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[56,23] cannot find symbol
+[ERROR]   symbol:   method getEducation()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[56,57] cannot find symbol
+[ERROR]   symbol:   method getEducation()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[58,51] cannot find symbol
+[ERROR]   symbol:   method getEducation()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[59,51] cannot find symbol
+[ERROR]   symbol:   method getDegree()
+[ERROR]   location: variable edu of type com.resumebuilder.model.Resume.Education
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[60,51] cannot find symbol
+[ERROR]   symbol:   method getInstitution()
+[ERROR]   location: variable edu of type com.resumebuilder.model.Resume.Education
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[60,82] cannot find symbol
+[ERROR]   symbol:   method getYear()
+[ERROR]   location: variable edu of type com.resumebuilder.model.Resume.Education
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[66,23] cannot find symbol
+[ERROR]   symbol:   method getSkills()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[66,54] cannot find symbol
+[ERROR]   symbol:   method getSkills()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] /C:/Users/Pravalika bitla/.gemini/antigravity/scratch/backend/src/main/java/com/resumebuilder/service/PdfGenerationService.java:[69,43] cannot find symbol
+[ERROR]   symbol:   method getSkills()
+[ERROR]   location: variable resume of type com.resumebuilder.model.Resume
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

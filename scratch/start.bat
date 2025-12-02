@@ -1,0 +1,13 @@
+@echo off
+echo Starting Online Resume Builder...
+
+echo Starting Backend...
+start "Backend" cmd /c "cd backend && mvn spring-boot:run"
+
+echo Starting Frontend...
+start "Frontend" cmd /c "cd frontend && npm run dev"
+
+echo Application is starting...
+echo Backend will be at http://localhost:8080
+echo Frontend will be at http://localhost:5173
+pause
